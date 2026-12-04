@@ -13,7 +13,7 @@ const bddTestDir = defineBddConfig({
 
 export default defineConfig<{ screenshotMode: ScreenshotMode }>({
   testDir: bddTestDir,
-  outputDir: path.resolve(__dirname, 'test-results'),
+  outputDir: path.resolve(__dirname, 'playwright/results'),
 
   fullyParallel: true,
   forbidOnly: runningInCI,
