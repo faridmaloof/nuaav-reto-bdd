@@ -1,0 +1,14 @@
+# Node dependencies and npm debug logs
+node_modules/
+npm-debug.log*
+
+# Playwright output and generated authentication state
+test-results/
+playwright/results/
+playwright/report/
+playwright/generated-tests/
+playwright/.auth/
+
+# Local operating-system files
+.DS_Store
+Thumbs.db

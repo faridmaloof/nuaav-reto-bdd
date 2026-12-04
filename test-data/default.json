@@ -1,0 +1,45 @@
+{
+  "users": {
+    "standard": { "username": "standard_user", "password": "secret_sauce" },
+    "performanceGlitch": { "username": "performance_glitch_user", "password": "secret_sauce" }
+  },
+  "products": {
+    "backpack": { "name": "Sauce Labs Backpack", "price": 29.99 },
+    "bikeLight": { "name": "Sauce Labs Bike Light", "price": 9.99 },
+    "boltTShirt": { "name": "Sauce Labs Bolt T-Shirt", "price": 15.99 },
+    "fleeceJacket": { "name": "Sauce Labs Fleece Jacket", "price": 49.99 },
+    "onesie": { "name": "Sauce Labs Onesie", "price": 7.99 },
+    "redTShirt": { "name": "Test.allTheThings() T-Shirt (Red)", "price": 15.99 }
+  },
+  "customer": {
+    "firstName": "Ana",
+    "lastName": "Pérez",
+    "postalCode": "110111"
+  },
+  "messages": {
+    "login": {
+      "invalidCredentials": "Username and password do not match any user in this service",
+      "lockedOut": "Sorry, this user has been locked out",
+      "protectedPage": "You can only access '{path}' when you are logged in"
+    },
+    "checkout": {
+      "firstNameRequired": "First Name is required",
+      "lastNameRequired": "Last Name is required",
+      "postalCodeRequired": "Postal Code is required"
+    },
+    "orderConfirmation": "Thank you for your order!"
+  },
+  "pricing": {
+    "salesTaxRate": 0.08
+  },
+  "performance": {
+    "loginToCatalogueMs": 15000,
+    "hardWaitMs": 25000
+  },
+  "sorting": {
+    "nameAscending": { "label": "Name (A to Z)", "optionValue": "az", "key": "name", "descending": false },
+    "nameDescending": { "label": "Name (Z to A)", "optionValue": "za", "key": "name", "descending": true },
+    "priceLowToHigh": { "label": "Price (low to high)", "optionValue": "lohi", "key": "price", "descending": false },
+    "priceHighToLow": { "label": "Price (high to low)", "optionValue": "hilo", "key": "price", "descending": true }
+  }
+}

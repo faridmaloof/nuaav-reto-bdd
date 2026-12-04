@@ -1,0 +1,22 @@
+{
+  "name": "saucedemo-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + TypeScript end-to-end suite for SauceDemo",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "bddgen && playwright test",
+    "test:list": "bddgen && playwright test --list",
+    "postinstall": "bddgen",
+    "report": "playwright show-report playwright/report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "playwright-bdd": "^9.2.1",
+    "typescript": "^7.0.2"
+  }
+}
