@@ -4,7 +4,7 @@ End-to-end tests for SauceDemo, written in TypeScript.
 
 ## Install
 
-Use Node.js 22 (`.nvmrc`), then install the dependencies and browsers:
+Use Node.js 26 (`.nvmrc`), then install the dependencies and browsers. The project engine range also accepts Node.js 22 and 24:
 
 ```bash
 npm install
